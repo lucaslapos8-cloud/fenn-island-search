@@ -1,0 +1,11 @@
+# A search bar that drops out of the island: apps, files, settings, sums, the
+# clipboard, small actions, and (with our Notifications plugin) your chats.
+id = "island-search"
+name = "Island Search"
+icon = "magnifying-glass"
+size = "wide"
+run = ["python", "main.py"]
+page_size = [460, 300]
+description = "Press Alt+Space and a glass search bar drops out of the island: open apps and files, search the web, do sums, use your clipboard history, run small actions, and write to your chats."
+author = "Lujlap"
+version = "1.0.0"
